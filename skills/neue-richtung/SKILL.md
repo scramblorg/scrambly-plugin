@@ -24,7 +24,7 @@ Nur wenn das klar ist oder die Person ausdrücklich sofort etwas sehen will, beg
 2. **Richtungen sammeln.** Verwandte Berufe liegen nah am heutigen, bei einer Detailhandelsfachfrau zum Beispiel fast nur im Verkauf. Will sie das Gebiet verlassen, hilft diese Liste nicht: Überleg dann selbst drei bis fünf Berufe, in denen ihre Stärken gefragt sind.
 3. **Prüfen, ob es Stellen gibt,** in ihrer Region und im gewünschten Pensum. Streich, was es kaum gibt.
 4. **Prüfen, was verlangt wird,** für die zwei besten Richtungen.
-5. **Einstiegsstellen suchen.** Einige Inserate sprechen Quereinsteiger:innen oder Einsteiger:innen ausdrücklich an. Das tun wenige, such deshalb auch ohne dieses Merkmal und lies die Anforderungen.
+5. **Einstiegsstellen suchen.** Einige Inserate sprechen Quereinsteiger:innen oder Einsteiger:innen ausdrücklich an. Such danach immer zusammen mit der neuen Richtung, sonst kommen vor allem Stellen aus ganz anderen Berufen. Das Merkmal allein beweist nichts, es steht auch bei Stellen, die einen bestimmten Abschluss verlangen: Lies die Anforderungen. Weil es nur wenige Inserate nennen, such auch ohne es.
 
 Das sind meistens sechs bis zehn Abfragen.
 

@@ -25,6 +25,7 @@ Das sind meistens fünf bis neun Abfragen. Passt ein Eintrag nicht zum Beruf, la
 
 - **Vieles davon sind Alltagsaufgaben des Berufs,** bei einer Buchhalterin zum Beispiel «Konten abstimmen». Wer im Beruf arbeitet, kann das meistens und hat es nur nicht erwähnt. Schlag es nicht als Weiterbildung vor, sondern frag nach und nimm es unter «kannst du schon» auf. Zu lernen lohnen sich eher Programme, Sprachen, Fachgebiete und Abschlüsse.
 - **Ähnliche Einträge** wie «Debitorenbuchhaltung führen» und «Debitorenbuchhaltung abwickeln» sind dasselbe. Fass sie zusammen und nimm den grösseren Anteil, zähl sie nie zusammen.
+- **Ein kleiner Anteil bei ihren eigenen Fähigkeiten** heisst noch nicht, dass sie wenig gefragt sind. Oft steht dasselbe unter einem anderen Namen in der Liste dessen, was fehlt: «Kundenreklamationen bearbeiten» kommt fast nie vor, «Reklamationen bearbeiten» oft. Schau dort nach, bevor du etwas als wenig gefragt bezeichnest, und nimm es unter «kannst du schon» auf.
 
 ## Antwort
 

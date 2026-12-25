@@ -1,7 +1,7 @@
 {
   "name": "scrambly",
   "displayName": "Scrambly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ihre Stellensuche in der Schweiz, gemeinsam mit Claude. Scrambly findet offene Stellen, die zu Ihnen passen, erklärt Inserate, gleicht sie mit Ihrem Profil ab und bereitet mit Ihnen Bewerbung und Vorstellungsgespräch vor. Die Stellen stammen direkt von den Websites der Arbeitgeber. Fragen Sie zum Beispiel: «Ich suche eine Stelle als Köchin in der Region Bern.» Das Konto ist kostenlos.",
   "author": {
     "name": "Scrambl. AG",
