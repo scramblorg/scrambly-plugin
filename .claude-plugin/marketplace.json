@@ -1,0 +1,15 @@
+{
+  "name": "scrambly",
+  "description": "Scrambly von Scrambl. AG",
+  "owner": {
+    "name": "Scrambl. AG",
+    "email": "support@scrambl.org"
+  },
+  "plugins": [
+    {
+      "name": "scrambly",
+      "source": "./",
+      "description": "Hilft bei der eigenen Stellensuche in der Schweiz, von der passenden Stelle bis zum Vorstellungsgespräch."
+    }
+  ]
+}

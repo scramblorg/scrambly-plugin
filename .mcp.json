@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scrambly": {
+      "type": "http",
+      "url": "https://js.mcp.scrambl.org"
+    }
+  }
+}
